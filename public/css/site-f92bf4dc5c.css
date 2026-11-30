@@ -690,6 +690,11 @@ html[data-theme="light"] .st-mq-track span{color:#3d424a!important;}
 .case-img img.fade-r,.p-feat .p-thumb-bg{-webkit-mask-image:none;mask-image:none;}
 @media(max-width:800px){.case-img img{aspect-ratio:auto;height:auto;padding:3rem .5rem 0;}}
 @media(max-width:900px){.p-feat .p-thumb-bg{top:3.25rem;}}
+.est-opcao,.est-add{position:relative;}
+.est-opcao input,.est-add input{display:block!important;position:absolute;width:1px;height:1px;margin:0;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;opacity:0;}
+.est-opcao:has(input:focus-visible),.est-add:has(input:focus-visible){outline:2px solid var(--acid);outline-offset:2px;}
+html[data-theme="light"] .est-opcao:has(input:focus-visible),html[data-theme="light"] .est-add:has(input:focus-visible){outline-color:var(--ink);}
+.p-link{min-height:1.75rem;}
 #wppModal{position:fixed;inset:0;z-index:1000;display:flex;align-items:flex-end;justify-content:center;pointer-events:none;opacity:0;transition:opacity .25s;}
 #wppModal.wpp-open{pointer-events:all;opacity:1;}
 #wppOverlay{position:absolute;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);}

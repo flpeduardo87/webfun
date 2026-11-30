@@ -31,7 +31,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <script src="/assets/js/icones-8662fae1.js"></script>
 <script>document.documentElement.dataset.theme = localStorage.getItem('wf-theme') || 'dark';</script>
-<link rel="stylesheet" href="/assets/css/site-25fea34b77.css">
+<link rel="stylesheet" href="/assets/css/site-92eb056d42.css">
 <script id="theme-color-js">
 (function(){
   var m=document.getElementById('metaTheme'),h=document.documentElement;if(!m)return;
@@ -1474,6 +1474,10 @@ document.addEventListener('DOMContentLoaded', function() {
   m.addEventListener('toggle',function(){html.classList.toggle('mm-aberto',m.open);});
 })();
 </script>
+<script id="a11y-fix-js">(function(){function s(){document.querySelectorAll('.est-opcao input,.est-add input').forEach(function(i){var l=i.closest('label');i.checked=!!(l&&l.classList.contains('ativo'));});}
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.est-opcao,.est-add'))setTimeout(s,0);});
+document.addEventListener('keydown',function(e){var i=e.target;if(!i.matches||!i.matches('.est-opcao input[type=radio]'))return;var k=e.key;if(['ArrowDown','ArrowRight','ArrowUp','ArrowLeft'].indexOf(k)<0)return;e.preventDefault();var all=[].slice.call(document.querySelectorAll('.est-opcao input[type=radio]'));var n=all[(all.indexOf(i)+(k==='ArrowDown'||k==='ArrowRight'?1:all.length-1))%all.length];n.focus();n.closest('label').click();});
+if(document.readyState!=='loading')s();else document.addEventListener('DOMContentLoaded',s);})();</script>
 </body>
 </html>
 
