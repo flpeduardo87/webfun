@@ -561,5 +561,13 @@ document.addEventListener('DOMContentLoaded', function() {
   m.addEventListener('toggle',function(){html.classList.toggle('mm-aberto',m.open);});
 })();
 </script>
+<script id="tema-rotulo">
+(function(){
+  var b=document.getElementById('themeToggle');if(!b)return;
+  var h=document.documentElement;
+  function s(){var t=h.dataset.theme==='light'?'Mudar para modo escuro':'Mudar para modo claro';b.setAttribute('aria-label',t);b.title=t;}
+  s();new MutationObserver(s).observe(h,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
 </body>
 </html>

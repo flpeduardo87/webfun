@@ -663,6 +663,14 @@ document.addEventListener('DOMContentLoaded', function() {
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.est-opcao,.est-add'))setTimeout(s,0);});
 document.addEventListener('keydown',function(e){var i=e.target;if(!i.matches||!i.matches('.est-opcao input[type=radio]'))return;var k=e.key;if(['ArrowDown','ArrowRight','ArrowUp','ArrowLeft'].indexOf(k)<0)return;e.preventDefault();var all=[].slice.call(document.querySelectorAll('.est-opcao input[type=radio]'));var n=all[(all.indexOf(i)+(k==='ArrowDown'||k==='ArrowRight'?1:all.length-1))%all.length];n.focus();n.closest('label').click();});
 if(document.readyState!=='loading')s();else document.addEventListener('DOMContentLoaded',s);})();</script>
+<script id="tema-rotulo">
+(function(){
+  var b=document.getElementById('themeToggle');if(!b)return;
+  var h=document.documentElement;
+  function s(){var t=h.dataset.theme==='light'?'Mudar para modo escuro':'Mudar para modo claro';b.setAttribute('aria-label',t);b.title=t;}
+  s();new MutationObserver(s).observe(h,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
 </body>
 </html>
 
