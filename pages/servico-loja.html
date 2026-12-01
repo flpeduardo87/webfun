@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <script src="/assets/js/icones-8662fae1.js"></script>
 <script>document.documentElement.dataset.theme = localStorage.getItem('wf-theme') || 'dark';</script>
-<link rel="stylesheet" href="/assets/css/site-336d8623c6.css">
+<link rel="stylesheet" href="/assets/css/site-0d4912359f.css">
 
 <!-- ── Hero visual upgrade ──────────────────────────────────────────────── -->
 <script id="theme-color-js">
@@ -737,14 +737,6 @@ z();if('ResizeObserver' in window)new ResizeObserver(z).observe(b);else addEvent
   var s=m.querySelector('summary'),html=document.documentElement,t=0;
   s.addEventListener('click',function(e){var n=Date.now();if(n-t<450){e.preventDefault();return;}t=n;});
   m.addEventListener('toggle',function(){html.classList.toggle('mm-aberto',m.open);});
-})();
-</script>
-<script id="tema-rotulo">
-(function(){
-  var b=document.getElementById('themeToggle');if(!b)return;
-  var h=document.documentElement;
-  function s(){var t=h.dataset.theme==='light'?'Mudar para modo escuro':'Mudar para modo claro';b.setAttribute('aria-label',t);b.title=t;}
-  s();new MutationObserver(s).observe(h,{attributes:true,attributeFilter:['data-theme']});
 })();
 </script>
 </body>

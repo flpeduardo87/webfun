@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <script src="/assets/js/icones-8662fae1.js"></script>
 <script>document.documentElement.dataset.theme = localStorage.getItem('wf-theme') || 'dark';</script>
-<link rel="stylesheet" href="/assets/css/site-5f4952d671.css">
+<link rel="stylesheet" href="/assets/css/site-70095c1af5.css">
 <script id="theme-color-js">
 (function(){
   var m=document.getElementById('metaTheme'),h=document.documentElement;if(!m)return;
@@ -604,7 +604,7 @@
 <section class="section estimador" id="contato" aria-labelledby="est-h2">
   <div class="wrap">
     <span class="eyebrow" id="orcamento">Orçamento rápido</span>
-    <h2 class="section-title" id="est-h2" style="color:var(--win-txt)">Vamos conversar?<br>Damos um norte.</h2>
+    <h2 class="section-title" id="est-h2" style="color:var(--win-txt)">Quanto custa o seu projeto?<br>Simule em poucos cliques.</h2>
     <div class="est-layout">
       <div class="est-form">
         <p class="est-label">O que você precisa?</p>
@@ -1352,14 +1352,6 @@ document.addEventListener('DOMContentLoaded', function() {
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.est-opcao,.est-add'))setTimeout(s,0);});
 document.addEventListener('keydown',function(e){var i=e.target;if(!i.matches||!i.matches('.est-opcao input[type=radio]'))return;var k=e.key;if(['ArrowDown','ArrowRight','ArrowUp','ArrowLeft'].indexOf(k)<0)return;e.preventDefault();var all=[].slice.call(document.querySelectorAll('.est-opcao input[type=radio]'));var n=all[(all.indexOf(i)+(k==='ArrowDown'||k==='ArrowRight'?1:all.length-1))%all.length];n.focus();n.closest('label').click();});
 if(document.readyState!=='loading')s();else document.addEventListener('DOMContentLoaded',s);})();</script>
-<script id="tema-rotulo">
-(function(){
-  var b=document.getElementById('themeToggle');if(!b)return;
-  var h=document.documentElement;
-  function s(){var t=h.dataset.theme==='light'?'Mudar para modo escuro':'Mudar para modo claro';b.setAttribute('aria-label',t);b.title=t;}
-  s();new MutationObserver(s).observe(h,{attributes:true,attributeFilter:['data-theme']});
-})();
-</script>
 </body>
 </html>
 
