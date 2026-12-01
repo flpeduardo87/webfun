@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d0d">
+  <title>Núcleo — Uma plataforma. Vários negócios.</title>
+  <meta name="description" content="Explore modelos digitais para alimentação, varejo, automotivo e serviços. Uma plataforma, um painel e experiências próprias para cada negócio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="showcase.css?v=2.7.4">
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const storefrontKeys = ['template', 'segmento', 'b', 'r', 'negocio', 'restaurante'];
+      if (storefrontKeys.some(key => params.has(key))) {
+        location.replace(`vitrine.html${location.search}${location.hash}`);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Núcleo, início">
+        <span class="brand__symbol">N<span>.</span></span>
+        <span class="brand__name"><strong>NÚCLEO</strong><small>PLATAFORMA</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#modelos">Modelos</a>
+        <a href="#plataforma">A plataforma</a>
+        <a class="main-nav__admin" href="admin/index.html?demo=1">Explorar painel <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero-section">
+      <div class="hero-glow hero-glow--one"></div>
+      <div class="hero-glow hero-glow--two"></div>
+      <div class="hero-layout page-width">
+        <div class="hero-copy-block">
+          <div class="eyebrow"><i></i> UMA PLATAFORMA DIGITAL MULTINICHO</div>
+          <h1>Um único núcleo.<br><span>Novas possibilidades.</span></h1>
+          <p class="hero-lead">Experiências digitais pensadas para cada tipo de negócio, com a mesma estrutura inteligente por trás.</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#modelos">Explorar modelos <span>↓</span></a>
+            <a class="button button--quiet" href="admin/index.html?demo=1">Conhecer o painel <span>↗</span></a>
+          </div>
+          <div class="hero-proof">
+            <div><strong>04</strong><span>motores disponíveis</span></div>
+            <b></b>
+            <div><strong>01</strong><span>painel administrativo</span></div>
+            <b></b>
+            <div><strong>∞</strong><span>nichos para evoluir</span></div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="Prévia dos modelos disponíveis">
+          <div class="showcase-orbit showcase-orbit--outer"></div>
+          <div class="showcase-orbit showcase-orbit--inner"></div>
+          <div class="showcase-window">
+            <div class="showcase-window__top"><span class="window-dots"><i></i><i></i><i></i></span><span>NÚCLEO / MODELOS</span><span class="window-status"><i></i> ONLINE</span></div>
+            <div class="showcase-window__body">
+              <div class="showcase-window__heading"><small>UM SISTEMA, DIFERENTES EXPERIÊNCIAS</small><strong>Escolha seu próximo<br>modelo de negócio.</strong></div>
+              <div class="showcase-mini-grid">
+                <a href="vitrine.html?template=food" class="mini-model mini-model--food"><span>🍕</span><strong>Alimentação</strong><small>Cardápio & pedidos</small><i>↗</i></a>
+                <a href="vitrine.html?template=retail" class="mini-model mini-model--retail"><span>✳</span><strong>Varejo</strong><small>Catálogo & sacola</small><i>↗</i></a>
+                <a href="vitrine.html?template=automotive" class="mini-model mini-model--auto"><span>↗</span><strong>Automotivo</strong><small>Estoque & leads</small><i>↗</i></a>
+                <a href="vitrine.html?template=services" class="mini-model mini-model--services"><span>✦</span><strong>Serviços</strong><small>Orçamentos & agenda</small><i>↗</i></a>
+              </div>
+              <div class="showcase-window__footer"><span><i></i> Um painel para gerenciar tudo</span><span>V2.7</span></div>
+            </div>
+          </div>
+          <div class="floating-chip floating-chip--top"><span>✦</span> Experiências próprias</div>
+          <div class="floating-chip floating-chip--bottom"><span>◷</span> Agenda & reservas</div>
+        </div>
+      </div>
+      <div class="hero-bottom-line page-width"><span>DESENHADO PARA CRESCER COM O SEU NEGÓCIO</span><span>ROLE PARA EXPLORAR <i>↓</i></span></div>
+    </section>
+
+    <section class="models-section page-width" id="modelos">
+      <div class="section-heading">
+        <div><div class="eyebrow"><i></i> MODELOS DISPONÍVEIS</div><h2>Uma base.<br><span>Quatro experiências.</span></h2></div>
+        <p>Cada segmento recebe sua própria linguagem, recursos e jornada de conversão. Explore as demonstrações e veja como o mesmo núcleo se adapta.</p>
+      </div>
+
+      <div class="model-grid">
+        <article class="model-card model-card--food">
+          <a class="model-card__visual" href="vitrine.html?template=food" aria-label="Explorar modelo de Alimentação">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85" alt="Pizza artesanal recém-saída do forno" loading="lazy">
+            <span class="model-number">01 / FOOD</span><span class="model-open">↗</span>
+            <span class="visual-label"><small>EXPERIÊNCIA DE</small><strong>Alimentação</strong></span>
+          </a>
+          <div class="model-card__content"><div class="model-card__meta"><span>🍕</span><span>Pedidos e delivery</span></div><h3>Alimentação</h3><p>Cardápio digital, adicionais, carrinho, retirada e entrega com fechamento pelo WhatsApp.</p><div class="model-card__actions"><a href="vitrine.html?template=food">Ver demonstração <span>↗</span></a><a href="admin/index.html?demo=1&template=food">Painel demo</a></div></div>
+        </article>
+
+        <article class="model-card model-card--retail">
+          <a class="model-card__visual" href="vitrine.html?template=retail" aria-label="Explorar modelo de Varejo">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Experiência de compras e moda" loading="lazy">
+            <span class="model-number">02 / RETAIL</span><span class="model-open">↗</span>
+            <span class="visual-label"><small>EXPERIÊNCIA DE</small><strong>Varejo</strong></span>
+          </a>
+          <div class="model-card__content"><div class="model-card__meta"><span>✳</span><span>Catálogo e sacola</span></div><h3>Varejo</h3><p>Catálogo visual, variações, seleção de produtos e consulta ou compra assistida pelo WhatsApp.</p><div class="model-card__actions"><a href="vitrine.html?template=retail">Ver demonstração <span>↗</span></a><a href="admin/index.html?demo=1&template=retail">Painel demo</a></div></div>
+        </article>
+
+        <article class="model-card model-card--auto">
+          <a class="model-card__visual" href="vitrine.html?template=automotive" aria-label="Explorar modelo Automotivo">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85" alt="Automóvel em exposição" loading="lazy">
+            <span class="model-number">03 / AUTO</span><span class="model-open">↗</span>
+            <span class="visual-label"><small>EXPERIÊNCIA DE</small><strong>Automotivo</strong></span>
+          </a>
+          <div class="model-card__content"><div class="model-card__meta"><span>↗</span><span>Estoque e oportunidades</span></div><h3>Automotivo</h3><p>Vitrine de veículos, ficha técnica, filtros e captação de interessados sem carrinho genérico.</p><div class="model-card__actions"><a href="vitrine.html?template=automotive">Ver demonstração <span>↗</span></a><a href="admin/index.html?demo=1&template=automotive">Painel demo</a></div></div>
+        </article>
+
+        <article class="model-card model-card--services">
+          <a class="model-card__visual" href="vitrine.html?template=services" aria-label="Explorar modelo de Serviços">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Profissionais colaborando em um ambiente de atendimento e serviços" loading="lazy">
+            <span class="model-number">04 / SERVICES</span><span class="model-open">↗</span>
+            <span class="visual-label"><small>EXPERIÊNCIA DE</small><strong>Serviços</strong></span>
+          </a>
+          <div class="model-card__content"><div class="model-card__meta"><span>✦</span><span>Orçamentos e agenda</span></div><h3>Serviços</h3><p>Serviços com preço flexível, solicitação de orçamento, avaliação e agendamento com disponibilidade.</p><div class="model-card__actions"><a href="vitrine.html?template=services">Ver demonstração <span>↗</span></a><a href="admin/index.html?demo=1&template=services">Painel demo</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="platform-section" id="plataforma">
+      <div class="page-width platform-layout">
+        <div class="platform-copy"><div class="eyebrow"><i></i> A PLATAFORMA</div><h2>Várias vitrines.<br><span>Uma operação.</span></h2><p>Em vez de construir um sistema diferente para cada nicho, o Núcleo compartilha a estrutura essencial e adapta a experiência ao contexto de cada negócio.</p><a class="text-link" href="admin/index.html?demo=1">Conhecer o painel administrativo <span>↗</span></a></div>
+        <div class="platform-grid">
+          <article class="platform-feature platform-feature--large"><span class="feature-icon">▦</span><small>GESTÃO CENTRALIZADA</small><strong>Um único painel<br>para cada negócio.</strong><p>Identidade, catálogo, pedidos, leads e agenda no mesmo ambiente.</p><div class="feature-lines"><i></i><i></i><i></i></div></article>
+          <article class="platform-feature"><span class="feature-icon">◷</span><small>AGENDA & RESERVAS</small><strong>Disponibilidade<br>sob controle.</strong><p>Horários, recursos e bloqueios em um fluxo integrado.</p></article>
+          <article class="platform-feature"><span class="feature-icon">↗</span><small>CONVERSÃO CONTEXTUAL</small><strong>Cada nicho<br>com seu fluxo.</strong><p>Pedidos, consultas, oportunidades ou agendamentos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section page-width">
+      <div><div class="eyebrow"><i></i> PRONTO PARA EXPLORAR?</div><h2>Encontre o modelo<br><span>do seu negócio.</span></h2><p>Comece pela demonstração e descubra como a plataforma pode evoluir junto com sua operação.</p></div>
+      <a class="button button--primary" href="#modelos">Explorar os quatro modelos <span>↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="page-width"><a class="brand brand--footer" href="#inicio"><span class="brand__symbol">N<span>.</span></span><span class="brand__name"><strong>NÚCLEO</strong><small>PLATAFORMA</small></span></a><span>Estrutura compartilhada. Experiências próprias.</span><small>Um produto WebFun</small></div></footer>
+  <script src="showcase.js?v=2.7.4"></script>
+</body>
+</html>
