@@ -9,28 +9,28 @@
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=5">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=5">
 <title>Site por assinatura: criação, hospedagem e ajustes por mês — Webfun</title>
-<meta name="description" content="Seu site profissional sem pagar tudo de uma vez: criação, hospedagem, segurança e alterações mensais em uma assinatura. Planos a partir de R$ 129 por mês.">
+<meta name="description" content="Seu site profissional sem pagar tudo de uma vez: criação, hospedagem, segurança e alterações mensais em uma assinatura. Planos a partir de R$ 99,90 por mês.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://webfun.com.br/site-por-assinatura">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Webfun">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Site por assinatura: criação, hospedagem e ajustes por mês — Webfun">
-<meta property="og:description" content="Seu site profissional sem pagar tudo de uma vez: criação, hospedagem, segurança e alterações mensais em uma assinatura. Planos a partir de R$ 129 por mês.">
+<meta property="og:description" content="Seu site profissional sem pagar tudo de uma vez: criação, hospedagem, segurança e alterações mensais em uma assinatura. Planos a partir de R$ 99,90 por mês.">
 <meta property="og:url" content="https://webfun.com.br/site-por-assinatura">
 <meta property="og:image" content="https://webfun.com.br/media/og-site.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Site por assinatura: criação, hospedagem e ajustes por mês — Webfun">
-<meta name="twitter:description" content="Seu site profissional sem pagar tudo de uma vez: criação, hospedagem, segurança e alterações mensais em uma assinatura. Planos a partir de R$ 129 por mês.">
+<meta name="twitter:description" content="Seu site profissional sem pagar tudo de uma vez: criação, hospedagem, segurança e alterações mensais em uma assinatura. Planos a partir de R$ 99,90 por mês.">
 <meta name="twitter:image" content="https://webfun.com.br/media/og-site.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <script src="/assets/js/icones-8662fae1.js"></script>
 <script>document.documentElement.dataset.theme = localStorage.getItem('wf-theme') || 'dark';</script>
-<link rel="stylesheet" href="/assets/css/site-13e1150cf6.css">
+<link rel="stylesheet" href="/assets/css/site-416bb9d03b.css">
 
 <!-- ── Hero visual upgrade ──────────────────────────────────────────────── -->
 <script id="theme-color-js">
@@ -41,8 +41,11 @@
 })();
 </script>
 <script>
-document.addEventListener('click',function(e){var b=e.target.closest('.as-toggle button');if(!b)return;var p=b.dataset.per;
-document.querySelectorAll('.as-toggle button').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
+document.addEventListener('click',function(e){var b=e.target.closest('.as-toggle button');if(!b)return;
+var sw=document.querySelector('.as-sw');var p=b.classList.contains('as-sw')?(sw.getAttribute('aria-checked')==='true'?'mes':'ano'):b.dataset.per;
+sw.setAttribute('aria-checked',p==='ano');
+document.querySelectorAll('.as-tl').forEach(function(x){x.classList.toggle('on',x.dataset.per===p);});
+document.querySelectorAll('.as-planos').forEach(function(x){x.classList.toggle('anual',p==='ano');});
 document.querySelectorAll('.as-preco').forEach(function(el){el.querySelector('b').textContent=el.dataset[p];el.querySelector('.as-per').textContent=p==='ano'?'/ano':'/mês';});
 document.querySelectorAll('.as-eq').forEach(function(el){el.textContent=el.dataset[p];});});
 </script>
@@ -120,41 +123,17 @@ document.querySelectorAll('.as-eq').forEach(function(el){el.textContent=el.datas
 </header>
 
 <!-- Hero -->
-<section class="svc-hero">
+<section class="svc-hero as-hero">
   <div class="hero-orb hero-orb-1"></div>
   <div class="hero-orb hero-orb-2"></div>
-  <div class="wrap svc-hero-inner">
-    <div class="svc-hero-grid">
-    <div class="svc-hero-txt">
-    <div class="svc-bread"><a href="/">Início</a><span>/</span><a href="/servicos">Serviços</a><span>/</span><span class="svc-bread-atual">Site por assinatura</span></div>
-    <div class="svc-tag"><i data-lucide="repeat" style="width:.75rem;height:.75rem;stroke-width:2.5;pointer-events:none"></i> Site por assinatura</div>
-    <h1>Seu site profissional no ar por <em>R$ 129 por mês.</em></h1>
-    <p>Criação, hospedagem, segurança e alterações todo mês em uma assinatura só. Você não paga milhares de reais de entrada e nunca fica com um site parado.</p>
-    <div class="svc-hero-btns">
-      <a href="#planos" class="btn-acid">Ver os planos <span class="seta" aria-hidden="true"><i data-lucide="arrow-right"></i></span></a>
-      <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20site%20por%20assinatura." class="btn-outline" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a>
+  <div class="wrap as-hero-in">
+    <h1>Seu site profissional no ar<br class="as-br"> a partir de <em>R$ 99,90/mês</em></h1>
+    <p class="as-hero-sub">Criação, hospedagem, SSL e manutenção em uma única assinatura, sem pagar o projeto de uma vez. Do design à publicação, a Webfun cuida de tudo.</p>
+    <div class="as-hero-btns">
+      <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20assinar%20a%20cria%C3%A7%C3%A3o%20do%20meu%20site%20profissional.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" class="btn-acid" target="_blank" rel="noopener"><i data-lucide="message-circle" class="as-ico"></i> Começar agora pelo WhatsApp</a>
+      <a href="#planos" class="btn-outline">Ver planos <i data-lucide="arrow-down" class="as-ico"></i></a>
     </div>
-    <div class="svc-hero-meta">
-      <div class="svc-meta-item"><span class="svc-meta-val">R$ 0</span><span class="svc-meta-lbl">de entrada</span></div>
-      <div class="svc-meta-item"><span class="svc-meta-val">5–10</span><span class="svc-meta-lbl">dias úteis para ir ao ar</span></div>
-      <div class="svc-meta-item"><span class="svc-meta-val">Todo mês</span><span class="svc-meta-lbl">ajustes incluídos</span></div>
-    </div>
-    </div>
-    <div class="svc-vis" aria-hidden="true"><div class="svc-vis-glow"></div><div class="svc-vis-stage mg-hero"><template id="svc-vis-old">
-<div class="vw"><div class="vw-bar"><i class="vw-dot"></i><i class="vw-dot"></i><i class="vw-dot"></i><span class="vw-url"><i data-lucide="lock"></i>suaempresa.com.br</span></div><div class="vw-body">
-  <div class="vs-nav"><span class="vs-logo"></span><i class="sk"></i><i class="sk"></i><i class="sk"></i><span class="vs-btn">Contato</span></div>
-  <div class="vs-hero">
-    <div><span class="vs-eb">Escritório fictício</span><div class="vs-h">Resultados que<br><em>falam por si.</em></div><i class="sk" style="width:95%"></i><i class="sk" style="width:70%"></i><span class="vs-cta">Agendar conversa <i data-lucide="arrow-right"></i></span></div>
-    <div class="vs-img"><i data-lucide="building-2"></i></div>
-  </div>
-  <div class="vs-cards">
-    <div><span class="vs-ci"><i data-lucide="award"></i></span><i class="sk"></i><i class="sk" style="width:60%"></i></div>
-    <div><span class="vs-ci"><i data-lucide="users"></i></span><i class="sk"></i><i class="sk" style="width:60%"></i></div>
-    <div><span class="vs-ci"><i data-lucide="map-pin"></i></span><i class="sk"></i><i class="sk" style="width:60%"></i></div>
-  </div>
-</div></div></template><div class="svc-mg"><div class="mg-shot on"><div class="mg-inner"><div class="mg-win"><div class="hx-bar"><span class="hx-dots"><i></i><i></i><i></i></span><span class="hx-url"><i data-lucide="lock"></i>suaempresa.com.br</span></div><div class="mg-body"><div class="hs-nav"><span class="hs-logo">Clínica<b>Sol</b></span><i class="hx-sk"></i><i class="hx-sk"></i><i class="hx-sk"></i><span class="hs-btn">Agendar</span></div><div class="hs-banner"><div class="hs-banner-txt"><span class="hx-eb">Saúde & bem-estar</span><div class="hs-h">Cuidado que<br><em>transforma.</em></div><span class="hs-sub">Consultas, exames e retorno em um só lugar, com agenda online.</span><span class="hs-ctas"><span class="hx-cta">Agendar consulta <i data-lucide="arrow-right"></i></span></span></div><div class="hs-trust"><span><i data-lucide="star"></i>4,9 no Google</span><span><i data-lucide="users"></i>+2.000 pacientes</span></div></div><div class="hx-kpis"><div><small>Visitas/dia</small><b>127</b><em>+34%</em></div><div><small>Contatos</small><b>18</b><em>+22%</em></div><div><small>Avaliação</small><b>4,9</b><em>Google</em></div></div></div></div></div></div></div><!--/svc-mg--><div class="vchip vchip-a"><span class="vchip-ico"><i data-lucide="search"></i></span><span>1ª página do Google<small>busca local otimizada</small></span></div><div class="vchip vchip-b"><span class="vchip-ico"><i data-lucide="mail"></i></span><span>Novo contato recebido<small>via formulário do site</small></span></div>
-    </div></div>
-    </div>
+    <p class="as-hero-trust"><b>+50 projetos entregues</b> · 5,0 no Google · Atendimento online, no Brasil e no exterior</p>
   </div>
 </section>
 
@@ -165,41 +144,45 @@ document.querySelectorAll('.as-eq').forEach(function(el){el.textContent=el.datas
       <span class="eyebrow" style="color:var(--win-muted)">Planos</span>
       <h2 id="as-planos-h" class="as-h">Escolha o tamanho do site. <em>O resto fica com a Webfun.</em></h2>
       <p>Todos os planos têm design feito para a sua marca, hospedagem rápida, certificado de segurança e suporte direto com quem faz o site.</p>
-      <div class="as-toggle" role="group" aria-label="Forma de pagamento">
-        <button type="button" class="on" data-per="mes" aria-pressed="true">Mensal</button>
-        <button type="button" data-per="ano" aria-pressed="false">Anual <span>2 meses grátis</span></button>
+      <div class="as-toggle">
+        <button type="button" class="as-tl on" data-per="mes">Mensal</button>
+        <button type="button" class="as-sw" role="switch" aria-checked="false" aria-label="Pagamento anual"><i></i></button>
+        <button type="button" class="as-tl" data-per="ano">Anual</button>
       </div>
     </div>
     <div class="as-grid">
       <article class="as-plano">
         
+        <span class="as-off">17% OFF</span>
         <h3>Essencial</h3>
         <p class="as-para">Uma página para apresentar o serviço e levar o visitante ao WhatsApp.</p>
-        <div class="as-preco" data-mes="129" data-ano="1.290"><small>R$</small> <b>129</b><span class="as-per">/mês</span></div>
-        <p class="as-eq" data-mes="Sem taxa de entrada" data-ano="Pagamento anual, 2 meses grátis">Sem taxa de entrada</p>
+        <div class="as-preco" data-mes="99,90" data-ano="999"><small>R$</small> <b>99,90</b><span class="as-per">/mês</span></div>
+        <p class="as-eq" data-mes="Sem taxa de entrada" data-ano="Equivale a R$ 83,25 por mês">Sem taxa de entrada</p>
         <ul><li><i data-lucide="check"></i><span>Landing page de uma página</span></li><li><i data-lucide="check"></i><span>Design feito para a sua marca</span></li><li><i data-lucide="check"></i><span>Hospedagem e certificado SSL</span></li><li><i data-lucide="check"></i><span>Botão e chamadas para o WhatsApp</span></li><li><i data-lucide="check"></i><span>1 alteração por mês</span></li><li><i data-lucide="check"></i><span>Suporte pelo WhatsApp</span></li></ul>
-        <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Essencial%20do%20site%20por%20assinatura." class="btn-outline as-btn" target="_blank" rel="noopener">Assinar o Essencial <span class="seta" aria-hidden="true"><i data-lucide="arrow-right"></i></span></a>
+        <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Essencial%20(site%20por%20assinatura)." class="btn-outline as-btn" target="_blank" rel="noopener">Assinar o Essencial <span class="seta" aria-hidden="true"><i data-lucide="arrow-right"></i></span></a>
       </article>
       <article class="as-plano as-top">
         <span class="as-selo">Mais escolhido</span>
+        <span class="as-off">17% OFF</span>
         <h3>Profissional</h3>
         <p class="as-para">Site completo para quem quer passar credibilidade e aparecer no Google.</p>
-        <div class="as-preco" data-mes="189" data-ano="1.890"><small>R$</small> <b>189</b><span class="as-per">/mês</span></div>
-        <p class="as-eq" data-mes="Sem taxa de entrada" data-ano="Pagamento anual, 2 meses grátis">Sem taxa de entrada</p>
+        <div class="as-preco" data-mes="149,90" data-ano="1.499"><small>R$</small> <b>149,90</b><span class="as-per">/mês</span></div>
+        <p class="as-eq" data-mes="Sem taxa de entrada" data-ano="Equivale a R$ 124,92 por mês">Sem taxa de entrada</p>
         <ul><li><i data-lucide="check"></i><span>Site com até 5 páginas</span></li><li><i data-lucide="check"></i><span>Tudo do plano Essencial</span></li><li><i data-lucide="check"></i><span>SEO técnico para o Google</span></li><li><i data-lucide="check"></i><span>Perfil no Google configurado</span></li><li><i data-lucide="check"></i><span>3 alterações por mês</span></li><li><i data-lucide="check"></i><span>Relatório mensal de visitas</span></li></ul>
-        <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Profissional%20do%20site%20por%20assinatura." class="btn-acid as-btn" target="_blank" rel="noopener">Assinar o Profissional <span class="seta" aria-hidden="true"><i data-lucide="arrow-right"></i></span></a>
+        <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Profissional%20(site%20por%20assinatura)." class="btn-acid as-btn" target="_blank" rel="noopener">Assinar o Profissional <span class="seta" aria-hidden="true"><i data-lucide="arrow-right"></i></span></a>
       </article>
       <article class="as-plano">
         
+        <span class="as-off">17% OFF</span>
         <h3>Completo</h3>
         <p class="as-para">Para quem quer publicar conteúdo e crescer nas buscas todo mês.</p>
-        <div class="as-preco" data-mes="289" data-ano="2.890"><small>R$</small> <b>289</b><span class="as-per">/mês</span></div>
-        <p class="as-eq" data-mes="Sem taxa de entrada" data-ano="Pagamento anual, 2 meses grátis">Sem taxa de entrada</p>
+        <div class="as-preco" data-mes="249,90" data-ano="2.499"><small>R$</small> <b>249,90</b><span class="as-per">/mês</span></div>
+        <p class="as-eq" data-mes="Sem taxa de entrada" data-ano="Equivale a R$ 208,25 por mês">Sem taxa de entrada</p>
         <ul><li><i data-lucide="check"></i><span>Site com até 10 páginas</span></li><li><i data-lucide="check"></i><span>Tudo do plano Profissional</span></li><li><i data-lucide="check"></i><span>Blog para publicar artigos</span></li><li><i data-lucide="check"></i><span>Perfil no Google otimizado</span></li><li><i data-lucide="check"></i><span>5 alterações por mês</span></li><li><i data-lucide="check"></i><span>Relatório mensal de visitas e contatos</span></li></ul>
-        <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Completo%20do%20site%20por%20assinatura." class="btn-outline as-btn" target="_blank" rel="noopener">Assinar o Completo <span class="seta" aria-hidden="true"><i data-lucide="arrow-right"></i></span></a>
+        <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Completo%20(site%20por%20assinatura)." class="btn-outline as-btn" target="_blank" rel="noopener">Assinar o Completo <span class="seta" aria-hidden="true"><i data-lucide="arrow-right"></i></span></a>
       </article>
     </div>
-    <p class="as-nota">Precisa de loja virtual, sistema ou algo fora dos planos? <a href="/servicos">Veja os outros serviços</a> ou <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Preciso%20de%20um%20projeto%20fora%20dos%20planos%20de%20assinatura." target="_blank" rel="noopener">peça um orçamento</a>.</p>
+    <p class="as-nota">Quer vender online? Veja a <a href="/loja-por-assinatura">loja por assinatura</a>. Já tem site? Conheça a <a href="/manutencao-de-sites">manutenção mensal</a>. Precisa de algo fora dos planos? <a href="https://wa.me/5547997618824?text=Ol%C3%A1!%20Preciso%20de%20um%20projeto%20fora%20dos%20planos%20de%20assinatura." target="_blank" rel="noopener">Peça um orçamento</a>.</p>
   </div>
 </section>
 
@@ -222,7 +205,7 @@ document.querySelectorAll('.as-eq').forEach(function(el){el.textContent=el.datas
       </div>
       <div class="as-col as-col-top">
         <h3>Assinatura</h3>
-        <p class="as-col-sub">A partir de R$ 129 por mês, sem entrada</p>
+        <p class="as-col-sub">A partir de R$ 99,90 por mês, sem entrada</p>
         <ul>
           <li><i data-lucide="check"></i><span>Começa sem pagar o projeto inteiro</span></li>
           <li><i data-lucide="check"></i><span>Hospedagem e segurança já incluídas</span></li>
