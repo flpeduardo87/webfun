@@ -936,6 +936,8 @@ html[data-theme="light"] .st-mq-track span{color:#3d424a!important;}
 .as-plano .btn-outline *,.as-hero .btn-outline *{color:inherit;}
 .as-plano .btn-outline:hover,.as-hero .btn-outline:hover{border-color:var(--acid)!important;color:var(--acid)!important;}
 .as-btn{display:flex;width:100%;box-sizing:border-box;justify-content:center!important;gap:.7rem;text-align:center;}
+.as-plano .as-btn .seta{position:static!important;margin:0!important;width:1.1rem!important;height:1.1rem!important;background:none!important;color:inherit!important;border-radius:0!important;transform:none!important;}
+.as-plano .as-btn .seta svg{width:1.1rem!important;height:1.1rem!important;stroke-width:2.5;}
 .as-nota{margin-top:2rem;font-size:.88rem;color:rgba(255,255,255,.55);}
 .as-nota a{color:#fff;text-decoration:underline;text-underline-offset:3px;}
 .as-nota a:hover{color:var(--acid);}
