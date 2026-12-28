@@ -44,6 +44,9 @@ http.createServer((req, res) => {
   /* URL limpa: só para páginas do site (pages/); arquivos de public/ (ex.: /modelos/...) ficam como estão */
   let base = pathname.replace(/\/+$/, '').replace(/\.html$/i, '');
   if (base === '' || base === '/index') base = '/';
+  /* endereços antigos das páginas de serviço (renomeadas em 2026-12-28) */
+  const MOVIDAS = { '/servico-site': '/criacao-de-sites', '/servico-loja': '/loja-virtual', '/servico-landing': '/landing-page', '/servico-sistema': '/sistema-sob-medida', '/servico-automacao': '/automacao-com-ia', '/servico-app': '/desenvolvimento-de-aplicativos' };
+  if (MOVIDAS[base]) return redirect(res, 'https://' + HOST + MOVIDAS[base] + search);
   const isPage = base === '/' || (base.indexOf('..') < 0 && fs.existsSync(path.join(PAGES, base + '.html')));
   const clean = isPage ? base : pathname;
   if (host === 'www.' + HOST) return redirect(res, 'https://' + HOST + clean + search);
